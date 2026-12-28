@@ -70,7 +70,7 @@
 
 ### Toolbox
 
-**I write:** Python, Java, C, SQL &nbsp;·&nbsp; **Used in my projects:** Rust, TypeScript, FastAPI, React, PostgreSQL, Docker, AWS
+**I write:** Python, Java, C, JavaScript, SQL (MySQL, PostgreSQL) &nbsp;·&nbsp; **Used in my projects:** Rust, TypeScript, FastAPI, React, Docker, AWS
 
 ### On campus
 
