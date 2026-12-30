@@ -7,7 +7,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-m.svg">
-  <img src="assets/hero.svg" width="100%" alt="Udit Pandya, B.Tech Computer Science student at KIIT. Security comes first, with machine learning and backend work alongside.">
+  <img src="assets/hero.svg" width="100%" alt="Udit Pandya, B.Tech Computer Science student at KIIT. Security comes first, with AI, machine learning and backend work alongside.">
 </picture>
 
 ### Cybersecurity
@@ -31,7 +31,7 @@
   <img src="assets/sentinel.svg" width="100%" alt="Sentinel-Beacon: endpoint threat detection, in progress.">
 </picture>
 
-### Machine learning
+### AI and machine learning
 
 <a href="https://github.com/Uditpandya07/PhishX">
 <picture>
@@ -77,7 +77,7 @@
 
 ### Toolbox
 
-**I write:** Python, Java, C, JavaScript, SQL (MySQL, PostgreSQL) &nbsp;·&nbsp; **Used in my projects:** Rust, TypeScript, FastAPI, React, Docker, AWS
+**I write:** Python, Java, C, JavaScript, SQL (MySQL, PostgreSQL) &nbsp;·&nbsp; **Used in my projects:** Rust, TypeScript, FastAPI, scikit-learn, LangGraph, React, Docker, AWS
 
 ### On campus
 
