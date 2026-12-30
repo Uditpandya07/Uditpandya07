@@ -1,0 +1,33 @@
+# Redraws the commit counter and stores it on the "counter" branch, so main stays clean.
+name: Commit counter
+
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/**']
+
+permissions:
+  contents: write
+
+concurrency: commit-counter
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/counter.py "$RUNNER_TEMP/counter"
+      - name: Publish to the counter branch
+        run: |
+          cd "$RUNNER_TEMP/counter"
+          git init -q -b counter
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -qm "Update commit counter"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" counter
