@@ -1,7 +1,7 @@
 <a href="https://github.com/Uditpandya07?tab=repositories">
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Uditpandya07/Uditpandya07/counter/commits-m.svg">
-  <img src="https://raw.githubusercontent.com/Uditpandya07/Uditpandya07/counter/commits.svg" width="100%" alt="Live counter of my public commits on GitHub, refreshed automatically.">
+  <img src="https://raw.githubusercontent.com/Uditpandya07/Uditpandya07/counter/commits.svg" width="100%" alt="Live counter of my GitHub contributions, overall and this month.">
 </picture>
 </a>
 
