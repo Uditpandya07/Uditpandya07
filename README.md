@@ -1,3 +1,10 @@
+<a href="https://github.com/Uditpandya07?tab=repositories">
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Uditpandya07/Uditpandya07/counter/commits-m.svg">
+  <img src="https://raw.githubusercontent.com/Uditpandya07/Uditpandya07/counter/commits.svg" width="100%" alt="Live counter of my public commits on GitHub, refreshed automatically.">
+</picture>
+</a>
+
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-m.svg">
   <img src="assets/hero.svg" width="100%" alt="Udit Pandya, B.Tech Computer Science student at KIIT. Security comes first, with machine learning and backend work alongside.">
